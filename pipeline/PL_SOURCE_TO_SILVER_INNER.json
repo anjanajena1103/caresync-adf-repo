@@ -227,7 +227,7 @@
 						{
 							"type": "Query",
 							"text": {
-								"value": "UPDATE ctrl.audit_log\nSET STATUS='testing'\nWHERE adf_run_id ='a3'",
+								"value": "UPDATE ctrl.audit_log\nSET STATUS='SUCCESS'\nWHERE adf_run_id ='a3'",
 								"type": "Expression"
 							}
 						}
