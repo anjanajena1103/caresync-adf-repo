@@ -5,6 +5,9 @@
 		"factoryName": {
 			"value": "azure-data-factory-caresync-adf"
 		},
+		"ls_AzureDatabricks_properties_typeProperties_existingClusterId": {
+			"value": "1226-132926-e2g13dkn"
+		},
 		"ls_AzureKeyVault_properties_typeProperties_baseUrl": {
 			"value": "https://caresync-keyvault-pgs.vault.azure.net/"
 		},
@@ -28,9 +31,6 @@
 		},
 		"ls_postgresSql_properties_typeProperties_username": {
 			"value": "neondb_owner"
-		},
-		"ls_AzureDatabricks_properties_typeProperties_existingClusterId": {
-			"value": "1226-132926-e2g13dkn"
 		},
 		"containerUri": {
 			"value": ""
